@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Shots visual notes</title>
+<meta name="claude:search" content="Study notes on the film directing books Master Shots volumes 1 and 2. Drag a lens slider and a camera height slider to see how a shot changes, play ten camera moves seen from above, and read plain notes on each scene type. Includes a translation into AI video prompt wording and a practice exercise. Red cinema look. Also known as a cinematography cheat sheet or shot guide.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#160a0c);--ink:light-dark(#1c0d10,#f8eded);--dim:light-dark(#66484d,#c9adb1);--soft:light-dark(#f8e3e4,#2b1317);--line:light-dark(#dcbcc0,#573037);--red:#a8122a;--hot:light-dark(#a8122a,#ff8b98);--cam:light-dark(#1769aa,#7cc0f2);--a:#e0602f;--b:light-dark(#5a4fc0,#9d95f0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2{font-family:"League Gothic","Arial Narrow",sans-serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,8vw,76px)}h2{font-size:clamp(38px,5.5vw,54px)}h3{font-size:18px;line-height:1.3;margin:0}
+p{margin:10px 0;max-width:66ch}.red{background:var(--red);color:#fff}.soft{background:var(--soft)}
+button{font:600 16px "Instrument Sans",system-ui,sans-serif;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--cam);outline-offset:2px}.scroll{overflow-x:auto}
+svg{display:block;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;gap:44px}}
+.view{border:10px solid #17070a;border-radius:4px;background:#b8daf3}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) 62px;gap:4px 14px;align-items:center;margin-top:12px}
+.ctl input{width:100%;height:44px;accent-color:#fff}.ctl b{text-align:right}
+#msg{font-weight:600;min-height:3.1em;margin-bottom:0}
+nav{display:flex;gap:6px 20px;overflow-x:auto;white-space:nowrap}nav a{color:var(--ink);padding:14px 0;flex:none}
+</style>
+<header class="band red"><div class="in hero">
+<div><h1>The camera tells people how to feel</h1>
+<p>My visual notes on <i>Master Shots</i> volumes 1 and 2 by Christopher Kenworthy. Start with the two controls that matter most: lens and camera height.</p>
+<p>Drag the sliders. The camera backs away as the lens gets longer, so the woman stays the same size. Watch the man behind her.</p></div>
+<div><svg class="view" viewBox="20 10 640 320" role="img" aria-label="Simulated film frame: a woman in front and a man three metres behind her"><rect id="gr" x="20" y="200" width="640" height="600" fill="#d3c4bd"/><g id="posts"></g><g id="pb"></g><g id="pa"></g></svg>
+<div class="ctl"><label for="ln">Lens</label><input id="ln" type="range" min="18" max="135" value="35"><b id="lo">35mm</b>
+<label for="ht">Height</label><input id="ht" type="range" min="0.3" max="2.2" step="0.1" value="1.6"><b id="ho">1.6 m</b></div>
+<p id="msg" aria-live="polite">Middle lens: distance feels natural. Near eye level: we feel equal to her.</p></div>
+</div></header>
+<div class="soft" style="padding:0 max(5vw,16px)"><nav class="in" aria-label="Sections"><a href="#lens">Lens and height</a><a href="#moves">Ten moves</a><a href="#book1">Book 1</a><a href="#book2">Book 2</a><a href="#choose">Choosing a shot</a><a href="#prompts">AI prompts</a><a href="#practice">Practice</a></nav></div>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 36px;margin-top:24px}
+.cols p{margin:4px 0 0}.cols>div{border-top:2px solid var(--hot);padding-top:12px}.red .cols>div{border-color:#fff}
+</style>
+<section class="band" id="lens"><div class="in"><h2>What the lens and height are saying</h2>
+<div class="cols">
+<div><h3>Long lens, 85mm and up</h3><p>Shot from far away, so distance looks squeezed. Fake punches seem to land, a chaser seems close, two people seem intimate. The background goes soft.</p></div>
+<div><h3>Wide lens, 18 to 28mm</h3><p>Shot from close, so distance looks stretched. Anyone moving towards us rushes and looms. Good for threat, panic and small spaces.</p></div>
+<div><h3>Low camera</h3><p>We look up, so the person gains power. Use it for heroes, bullies, or a parent seen by a child.</p></div>
+<div><h3>High camera</h3><p>We look down, so the person seems small, watched or lost.</p></div>
+<div><h3>Eye level</h3><p>We side with the person whose eyes we share. In a scene between two people, keeping the camera at one person's height makes it their scene.</p></div>
+<div><h3>Contrast</h3><p>Shoot one person low and wide and the other at eye level on a long lens. The audience knows who is dangerous before anyone speaks.</p></div>
+</div></div></section>
+
+<style>
+.pl{background:var(--bg);border-radius:6px;padding:14px;margin-top:20px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}.row span{width:100%;font-weight:600}
+#cap{font-size:19px;min-height:3.1em;margin:12px 4px 0}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:30px 44px;margin-top:36px}
+.list dl{margin:6px 0 10px;display:grid;grid-template-columns:78px minmax(0,1fr);gap:4px 12px}.list dt{color:var(--dim)}.list dd{margin:0}.list small{font-size:14px;color:var(--dim);font-weight:400}
+</style>
+<section class="band soft" id="moves"><div class="in"><h2>Ten moves, seen from above</h2>
+<p>Press one to play it. The blue wedge is what the camera sees and the dashed line is its path. Orange is the main character, purple is the other person.</p>
+<div class="pl"><div class="row" id="r1"><span>From book 1</span></div><div class="row" id="r2"><span>From book 2</span></div>
+<svg viewBox="0 0 680 300" role="img" aria-label="Overhead diagram of the selected move"><g id="sc"></g></svg><p id="cap" aria-live="polite"></p></div>
+<div class="list" id="notes"></div></div></section>
+
+<section class="band" id="book1"><div class="in"><h2>Book 1: move only when something changes</h2>
+<p>The first book covers action, suspense, reveals and emotion. Each kind of scene has one main job.</p>
+<div class="cols" id="b1"></div></div></section>
+
+<section class="band red" id="book2"><div class="in"><h2>Book 2: stop making people stare at each other</h2>
+<p>The second book is all dialogue. In real life, people rarely face each other squarely or hold eye contact. Where they stand and look should show what is going on between them.</p>
+<div class="cols" id="b2"></div></div></section>
+
+<style>
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:2px}.steps li{display:grid;grid-template-columns:minmax(0,1fr);gap:2px 32px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps b{font-size:20px;line-height:1.3}@media(min-width:760px){.steps li{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:baseline}}
+</style>
+<section class="band" id="choose"><div class="in"><h2>Five questions before any shot</h2>
+<ol class="steps">
+<li><b>What changes in this moment?</b><span>Power, closeness, knowledge or safety. Pick one.</span></li>
+<li><b>Whose moment is it?</b><span>Put the camera at that person's eye level and give them the clearest face.</span></li>
+<li><b>How close should others feel?</b><span>Long lens for near, wide lens for far.</span></li>
+<li><b>What moves, and why?</b><span>One move, set off by an actor or a turn in the story. Staying still is also a choice.</span></li>
+<li><b>What is different in the last second?</b><span>If nothing is different, you may not need the shot.</span></li></ol>
+<div class="cols">
+<div><h3>Keep her eyes in place</h3><p>During a push in, hold the eyes at one spot in the frame. The audience then feels the person, not the camera.</p></div>
+<div><h3>Show where everyone is first</h3><p>Once the layout is clear, you can break a rule on purpose, such as jumping to the other side of the pair.</p></div>
+<div><h3>Cut moving shots carefully</h3><p>Let a moving camera settle before cutting to a still one. Between two moving shots, cut while both are moving.</p></div>
+</div></div></section>
+
+<style>
+table{border-collapse:collapse;width:100%;margin-top:22px}th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}
+pre{background:var(--bg);padding:18px;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 0}.top{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:34px}
+</style>
+<section class="band soft" id="prompts"><div class="in"><h2>Turning it into AI prompts</h2>
+<p>This part is our own adaptation, not from the books. AI models need things they can see, so describe the result as well as the technique.</p>
+<table><thead><tr><th>The idea</th><th>What to write</th></tr></thead><tbody>
+<tr><td>Long lens</td><td>85mm lens from far away, compressed background, soft focus behind her</td></tr>
+<tr><td>Wide lens</td><td>24mm lens very close to him, background stretching away</td></tr>
+<tr><td>Low angle</td><td>Camera at waist height, tilted up at him</td></tr>
+<tr><td>A move with a reason</td><td>Slow push in as she reads the last line, then the camera settles</td></tr>
+<tr><td>No camera move</td><td>Locked-off static camera</td></tr>
+<tr><td>Both faces visible</td><td>She faces the camera, he is in three-quarter profile on the right</td></tr></tbody></table>
+<div class="top"><h3>Shot prompt to fill in</h3><button id="copy">Copy</button></div>
+<pre id="tpl">SCENE: [who] is [doing one thing] in [place], [time of day].
+PEOPLE: [age, face, hair, clothes]. Exactly [number] people.
+START: [pose, position, where they look]
+ACTION: [one physical action]
+END: [final pose, what is different]
+CAMERA: [shot size], [height and angle], [lens and how it looks], [one move or static], triggered by [what].
+LIGHT: only from [one source and direction].
+TIMING: 0-1s hold, 1-4s action and move, 4-5s settle.
+KEEP: same face, clothes and light throughout. One continuous shot.</pre>
+<p>For a still image, leave out ACTION and TIMING, and describe the single frozen moment.</p></div></section>
+
+<section class="band" id="practice"><div class="in"><h2>Practice: one letter, three stories</h2>
+<p>Take the same man, room and letter. Change only the camera.</p>
+<div class="cols">
+<div><h3>Push in</h3><p>85mm, eye level. The camera moves closer as he reads. The news is about him, and we feel it land.</p></div>
+<div><h3>Back away</h3><p>35mm, eye level. The camera retreats and the empty room grows around him. Someone isn't coming home.</p></div>
+<div><h3>High and still</h3><p>24mm from the ceiling corner. He never knows we are there. Now it feels like he is being watched.</p></div></div>
+<p style="margin-top:36px;font-size:15px;color:var(--dim)">These are study notes in our own words. They cover a selection of the 200 techniques, and the drawings are simplified and made for this page. For the full set, with film stills and set-up diagrams, see Christopher Kenworthy, Master Shots (2009) and Master Shots, Volume 2 (2011), Michael Wiese Productions.</p></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),S=110;
+const person=(x,yh,s,h,c)=>{const y=Y=>yh-s*(Y-h);return `<g fill="${c}"><circle cx="${x}" cy="${y(1.58)}" r="${s*.13}"/><path d="M${x-s*.2} ${y(1.4)}H${x+s*.2}L${x+s*.23} ${y(.75)}H${x-s*.23}Z"/><rect x="${x-s*.16}" y="${y(.76)}" width="${s*.12}" height="${s*.76}"/><rect x="${x+s*.04}" y="${y(.76)}" width="${s*.12}" height="${s*.76}"/></g>`};
+const sim=()=>{const f=+$('ln').value,h=+$('ht').value,D=f/50*4,yh=180+S*(.95-h),sc=z=>S*D/(D+z);$('gr').setAttribute('y',Math.max(10,yh));let s=sc(14),p='';
+for(let X=-14;X<=14;X+=3.5)p+=`<rect x="${340+s*X-s*.12}" y="${yh-s*(4-h)}" width="${s*.24}" height="${s*4}" fill="#7d6f73"/>`;
+$('posts').innerHTML=p;s=sc(3);$('pb').innerHTML=person(340+s*.95,yh,s,h,'#5a4fc0');$('pa').innerHTML=person(272,yh,S,h,'#d8501f');$('lo').textContent=f+'mm';$('ho').textContent=h.toFixed(1)+' m';
+$('msg').textContent=(f<35?'Wide lens: he feels far away. ':f>75?'Long lens: he feels right behind her. ':'Middle lens: distance feels natural. ')+(h<.9?'Low camera: she looks powerful.':h>1.8?'High camera: she looks small.':'Near eye level: we feel equal to her.')};
+$('ln').oninput=$('ht').oninput=sim;sim();
+
+const R=Math.PI/180,L=(a,b,t)=>a+(b-a)*t,C=t=>Math.max(0,Math.min(1,t)),E=t=>t*t*(3-2*t),ang=(p,q)=>Math.atan2(q[1]-p[1],q[0]-p[0])/R;
+const M=[
+[1,'Push in','Focus In','The camera moves closer as a realisation lands.','Someone understands something: bad news, a lie, a decision.','Use a longer lens and move smoothly, timed to the change in the face. Keep the eyes at one spot in the frame.','Moving too early, so the camera knows before the character does.',t=>({a:[500,150,180],c:[L(120,350,E(t)),150]})],
+[1,'Back away','Backwards Dolly','She walks at us, someone follows, and the gap never changes. She feels trapped.','Someone wants to leave a conversation and can\'t.','Stay still while they talk. Retreat only once she is walking right at the camera, and keep the same distance.','Letting the gaps change. The sameness is what feels like a trap.',t=>({a:[L(540,300,t),150,180],b:[L(620,380,t),150,180],c:[L(400,160,t),150]})],
+[1,'Final goodbye','Pendulum Pan','As he passes, the camera steps into his path and watches him go.','A character leaves for good.','Turn with him as he approaches. When he passes, drift onto the line he was walking and stop there.','Only turning the camera. The small step into his path creates the loss.',t=>({a:[L(90,610,t),100,0],c:[340,L(230,100,E(C((t-.45)/.3)))]})],
+[1,'Slide past','Pan and Slide','The camera rushes by while she keeps facing it. Her world spins.','Just before a fight, a showdown or a huge change.','She turns on the spot as the camera sweeps past on a long lens, so her face holds still and the background flies.','Using it for a small moment. It promises that something big comes next.',t=>{const c=[L(120,560,E(t)),230];return{a:[340,100,ang([340,100],c)],c}}],
+[1,'Empty doorway','Building Tension','The camera slides behind her until we see through the door. Nothing is there, and that is the scare.','Someone hears a noise and looks.','Begin with the doorway hidden. Slide low behind her until it opens up, then hold on the empty space.','Showing a monster. She could already see it, so the audience feels cheated.',t=>({a:[330,150,0],c:[170,L(45,150,E(t))],look:0,w:[[410,0,410,110],[410,190,410,300]]})],
+[2,'Default setup','Angle and reverse angle','Face to face, cutting from one to the other. Clear, but dull if you always do it.','The words are so strong that nothing should compete with them.','Match the distance and height on both sides. A small, equal push in on each person draws them together.','Using it for every conversation because time is short.',t=>{const f=t<.5;return{a:[250,110,0],b:[430,110,180],c:f?[470,180]:[210,180],at:f?[250,110]:[430,110],np:1}}],
+[2,'Side by side','Outer Focus','Both look the same way, so one shot holds both faces.','Couples, old friends, or two people avoiding the real subject.','Give them something to watch, such as a television or the sea. Allow short glances only.','Leaving out the reason. They need something to look at.',t=>({a:[300,80,90],b:[380,80,90],c:[340,L(270,210,E(t))],at:[340,80]})],
+[2,'Slow circle','Circling Dialogue','Two people talk calmly while the camera circles. We sense the danger under it.','Everyone is polite and somebody is in trouble.','Keep the actors nearly motionless and hold the same distance all the way round.','Drifting closer to the table halfway through, which weakens the effect.',t=>{const g=L(155,25,t)*R;return{a:[285,120,0],b:[395,120,180],c:[340+170*Math.cos(g),120+148*Math.sin(g)],at:[340,120],tb:1}}],
+[2,'Swap sides','Angle Exchange','They trade sides of the frame. Power has changed hands.','The moment one person wins the argument.','Shoot the start as a normal conversation. Go wide as they cross, then continue with the sides reversed.','Skipping the wide shot, which leaves the audience lost.',t=>{const e=E(t),p=[L(240,440,e),L(90,75,e)],q=[L(440,240,e),L(105,130,e)];return{a:[...p,ang(p,q)],b:[...q,ang(q,p)],c:[340,270],at:[340,105],np:1}}],
+[2,'Cross the barrier','Barrier','A wall keeps them apart until one finally walks around it.','Arguments, secrets, or people who are not ready to be close.','Put a real object between them: a wall, table, window or shelf. Save the crossing for the emotional peak.','Letting them cross early. The wait gives it weight.',t=>{const p=t<.35?[220,L(80,180,t/.35)]:t<.7?[L(220,410,(t-.35)/.35),180]:[L(410,425,(t-.7)/.3),L(180,110,(t-.7)/.3)];return{a:[...p,ang(p,[480,80])],b:[480,80,180],c:[340,275],at:[340,115],np:1,w:[[340,0,340,145]]}}]];
+const dot=(p,c)=>p?`<g transform="translate(${p[0]} ${p[1]}) rotate(${p[2]})" fill="var(--${c})"><path d="M12 -10L28 0L12 10Z"/><circle r="16"/></g>`:'';
+const draw=(m,t)=>{const s=m[7](t),d=s.look??ang(s.c,s.at||s.a),q=k=>[s.c[0]+420*Math.cos((d+k)*R),s.c[1]+420*Math.sin((d+k)*R)].join(' ');let h=`<path d="M${s.c.join(' ')}L${q(-19)}L${q(19)}Z" fill="var(--cam)" opacity=".2"/>`;
+if(!s.np){const p=[];for(let i=0;i<=30;i++)p.push(m[7](i/30).c.join(' '));h+=`<path d="M${p.join('L')}" fill="none" stroke="var(--cam)" stroke-width="2" stroke-dasharray="6 6"/>`}
+if(s.tb)h+='<rect x="315" y="100" width="50" height="40" rx="4" fill="var(--dim)"/>';
+(s.w||[]).forEach(w=>h+=`<line x1="${w[0]}" y1="${w[1]}" x2="${w[2]}" y2="${w[3]}" stroke="var(--dim)" stroke-width="9"/>`);
+$('sc').innerHTML=h+dot(s.b,'b')+dot(s.a,'a')+`<g transform="translate(${s.c[0]} ${s.c[1]}) rotate(${d})" fill="var(--cam)"><path d="M4 0L20 -11V11Z"/><rect x="-18" y="-11" width="24" height="22" rx="3"/></g>`};
+let raf;const still=matchMedia('(prefers-reduced-motion: reduce)');
+const pick=(i,play)=>{cancelAnimationFrame(raf);document.querySelectorAll('.row button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('cap').textContent=M[i][3];if(!play)return draw(M[i],0);if(still.matches)return draw(M[i],1);let s;const f=n=>{s??=n;const t=C((n-s)/3500);draw(M[i],t);if(t<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
+M.forEach((m,i)=>{const b=document.createElement('button');b.textContent=m[1];b.onclick=()=>pick(i,1);$('r'+m[0]).append(b)});
+$('notes').innerHTML=M.map(m=>`<div><h3>${m[1]} <small>In the book: ${m[2]}</small></h3><dl><dt>Use it when</dt><dd>${m[4]}</dd><dt>How</dt><dd>${m[5]}</dd><dt>Avoid</dt><dd>${m[6]}</dd></dl></div>`).join('');
+pick(0,0);
+const cols=a=>a.map(x=>`<div><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
+$('b1').innerHTML=cols([
+['Fights','Sell the hit without the danger. A long lens hides the gap between fist and face, and the victim\'s reaction does the rest.'],
+['Chases','The space around the runner matters more than speed. Emptiness behind someone can be scarier than a pursuer.'],
+['Entrances and exits','Give a first appearance a reveal: from a crowd, behind a door, or already watching in the background.'],
+['Suspense','Let us see a danger the character hasn\'t noticed, or make us wait beside an empty space.'],
+['Big emotional turns','Make an inner decision visible. The actor changes direction and the camera changes with them.'],
+['Reveals','Hide the information in the same shot, then uncover it with a mirror, a step aside or a turn.'],
+['Horror','Misdirect. Show the empty spot, give us something believable to worry about, then fill the spot.'],
+['Directing attention','Use light, focus, a colour or a handed-over object to lead the eye without a cut.'],
+['Cars','Drive slowly, use longer lenses, and favour one face at a time.'],
+['Arguments','Let the camera take sides. It can advance on the person losing, or retreat from the one winning.'],
+['Love scenes','Build with glances that miss each other. Faces and small details say more than bodies.']]);
+$('b2').innerHTML=cols([
+['Conflict','Contrast the two sides in height, lens and stillness. Turning a body away says more than shouting.'],
+['Rising tension','Tighten slowly: longer lenses, less space, or one person staying far too calm.'],
+['Power struggles','Doorways and edges work well, because nobody has won the space yet.'],
+['Groups','Use everyone\'s eyelines to show who matters and where they are.'],
+['Connecting people','Keep them apart first, by distance or an object, so that closeness has to be earned.'],
+['Revealing plot','Give hands something ordinary to do. Bring the face to camera at the moment it matters.'],
+['Walking and talking','Choose a reason for the walk. Someone is leaving, chasing or searching.'],
+['Intense emotion','Isolate the person as it hits. Show the wider room only when they return to it.'],
+['Intimacy','Close bodies with averted eyes can feel more intimate than a long stare.'],
+['Phone calls','Shoot the body and the room, not just the face. People act out what they feel.'],
+['Creative staging','Try different rooms, levels or directions before settling on face to face.']]);
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('tpl').textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren($('tpl'));b.textContent='Selected, now copy'}setTimeout(()=>b.textContent='Copy',2000)};
+}</script></body></html>
